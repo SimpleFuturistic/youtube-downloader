@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Streamlit local configuration
+.streamlit/config.toml
+
+# Downloaded media files
+*.mp4
+*.mp3
+*.m4a
+*.webm
+*.mkv
+*.avi
+*.mov
+*.wav
+*.flac
+
+# Temporary download files
+*.part
+*.ytdl
+*.temp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# Python temporary files
+*.bak
+*.swp
+*.swo
