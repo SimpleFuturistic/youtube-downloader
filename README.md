@@ -128,4 +128,10 @@ If you find an issue or have an idea that could make this project better, feel f
 
 ## 📄 License
 
-No open-source license has currently been specified. Unless a license is added to this repository, all rights are reserved by the copyright holder.
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright © 2026 SimpleFuturistic.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, provided that the original copyright notice and permission notice are included.
+
+See the [LICENSE](LICENSE) file for the full license text.
